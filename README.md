@@ -1,88 +1,40 @@
-🚚 Supply Chain Analysis & Performance Dashboard
+# 🚚 Supply Chain Analysis & Performance Dashboard
 
-An end-to-end **Supply Chain Analytics project** built using **MySQL / SQL and Microsoft Power BI** to analyze shipment performance, logistics costs, supplier operations, product distribution, delivery efficiency, and supply chain KPIs.
+An end-to-end **Supply Chain Analytics project** built using **MySQL and Microsoft Power BI** to analyze shipment performance, logistics costs, supplier operations, product distribution, delivery efficiency, and supply chain KPIs.
 
-The project transforms raw supply chain data into a structured analytical dataset and an interactive Power BI dashboard designed to support data-driven operational and management decisions.
+![Supply Chain Dashboard](Screenshot/dashboard_overview.png)
 
----
+## 📌 Project Overview
 
-📌 Project Overview
+Supply chain operations generate large volumes of transactional data related to shipments, vendors, products, freight, and delivery performance. This project transforms raw supply chain data into a structured analytical dataset and an interactive Power BI dashboard designed to support data-driven operational and management decisions.
 
-Supply chain operations generate large volumes of transactional data related to shipments, vendors, products, delivery schedules, transportation modes, costs, and geographic distribution.
+## 📊 Dataset
 
-This project focuses on analyzing supply chain performance by transforming raw shipment-level data into meaningful business insights.
+- **10,324 shipments**
+- **43 countries**
+- **73 vendors**
 
-The analysis covers:
+## 🛠️ Tools Used
 
-- Shipment performance
-- Delivery and logistics operations
-- Product and product-group performance
-- Vendor and supplier analysis
-- Country-level distribution
-- Transportation and shipment modes
-- Freight and total cost analysis
-- Delivery efficiency
+- **MySQL** — data cleaning, transformation, analysis, and KPI generation
+- **Microsoft Power BI** — dashboard design, KPI reporting, and data visualization
+
+## 📈 Dashboard Analysis Areas
+
+- Shipment performance and delivery efficiency
+- Freight and logistics costs
+- Vendor and supplier performance
+- Product distribution and country-wise performance
 - Supply chain KPIs
-- Operational trends over time
 
-The project follows a structured data analytics workflow:
+## 🔍 Key Insights
 
-**Raw Data → SQL Data Cleaning → Data Transformation → SQL Analysis → Power BI Dashboard → Business Insights**
+- A small number of vendors contribute the majority of shipment volume, indicating high supplier dependency.
+- Delivery performance varies significantly across countries and regions.
+- Freight cost contributes a substantial share of overall shipment cost, highlighting logistics optimization opportunities.
+- Certain product categories show higher shipment frequency but lower delivery efficiency.
+- Shipment delays are concentrated among specific vendors and destinations rather than uniformly distributed.
 
----
+## 🎯 Business Value
 
- 🎯 Business Objective
-
-The primary objective of this project is to provide visibility into supply chain operations and identify factors affecting:
-
-- Shipment volume
-- Delivery performance
-- Logistics costs
-- Freight expenditure
-- Supplier performance
-- Product distribution
-- Geographic operations
-- Transportation efficiency
-
-The dashboard enables stakeholders to monitor key supply chain metrics and identify areas that may require operational attention.
-
----
-🛠️ Tools & Technologies
-
-| Technology | Purpose |
-|------------|---------|
-| **MySQL / SQL** | Data cleaning, transformation and analytical queries |
-| **Microsoft Power BI** | Interactive dashboard development and visualization |
-| **CSV** | Raw and transformed datasets |
-| **GitHub** | Project documentation and version control |
-
----
-
-🔄 Project Workflow
-
-
-Raw Supply Chain Dataset
-│
-▼
-Data Profiling
-│
-▼
-MySQL / SQL Data Cleaning
-│
-▼
-Data Transformation
-│
-▼
-Cleaned Analytical Dataset
-│
-▼
-SQL Analysis
-│
-▼
-Power BI Data Model
-│
-▼
-Interactive Dashboard
-│
-▼
-Business Insights
+The dashboard helps operations and management teams identify delivery bottlenecks, evaluate vendor performance, monitor freight costs, and improve supply chain efficiency through data-driven decisions.
