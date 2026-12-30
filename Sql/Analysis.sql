@@ -50,7 +50,7 @@ Shipment_Month,
 ROUND(SUM(Line_Item_Value),2) AS Total_Sales
 FROM scms_cleaned_mysql
 GROUP BY Shipment_Year, Shipment_Month
-ORDER BY Shipment_Year, Shipment_Month;
+ORDER BY Shipment_Year, FIELD(Shipment_Month,'January','February','March','April','May','June','July','August','September','October','November','December');
 
 SELECT Country,
 ROUND(SUM(Total_Cost),2) AS Total_Cost
