@@ -1,6 +1,6 @@
 # 🚚 Supply Chain Analysis & Performance Dashboard
 
-An end-to-end **Supply Chain Analytics project** built using **MySQL and Microsoft Power BI** to analyze shipment performance, logistics costs, supplier operations, product distribution, delivery efficiency, and supply chain KPIs.
+An end-to-end **Supply Chain Analytics project** built using **Python, MySQL and Microsoft Power BI** to analyze shipment performance, logistics costs, supplier operations, product distribution, delivery efficiency, and supply chain KPIs.
 
 ![Supply Chain Dashboard](Screenshot/dashboard_overview.png)
 
@@ -16,7 +16,8 @@ Supply chain operations generate large volumes of transactional data related to 
 
 ## 🛠️ Tools Used
 
-- **MySQL** — data cleaning, transformation, analysis, and KPI generation
+- **Python (Pandas, NumPy, Matplotlib, Seaborn)** — data cleaning and exploratory analysis in `Python/shipment_Data.ipynb`: fixing column names and data types, handling missing values (median/zero/Unknown fill, dropping rows without load date), removing encoding issues, creating Total Cost and Freight Percentage, exporting the cleaned CSV, and charts including top countries, shipment mode, product groups, distributions and a correlation heatmap
+- **MySQL** — supporting analysis queries only; data cleaning was done in Python
 - **Microsoft Power BI** — dashboard design, KPI reporting, and data visualization
 
 ## 📈 Dashboard Analysis Areas
