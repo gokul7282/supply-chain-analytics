@@ -1,6 +1,6 @@
 use Supply_Chain_Shipment_Pricing;
 SELECT COUNT(*) AS total_records
-FROM customer_churn_cleaned;
+FROM scms_cleaned_mysql;
 
 SELECT SUM(Line_Item_Value) AS Total_Sales
 FROM scms_cleaned_mysql;
